@@ -1,0 +1,328 @@
+
+@media  (min-width:1400px){
+    .container{
+        max-width: 1320px;
+    }
+    .col-xxl-1{
+        width: 8.33%;
+    }
+    .col-xxl-2{
+        width: 16.66%;
+    }
+    .col-xxl-3{
+        width: 24.99%;
+    }
+    .col-xxl-4{
+        width: 33.32%;
+    }
+    .col-xxl-5{
+        width: 41.65%;
+    }
+    .col-xxl-6{
+        width: 49.98%;
+    }
+    .col-xxl-7{
+        width: 58.31%;
+    }
+    .col-xxl-8{
+        width: 66.64%;
+    }
+    .col-xxl-9{
+        width: 74.97%;
+    }
+    .col-xxl-10{
+        width: 83.3%;
+    }
+    .col-xxl-11{
+        width: 91.63%;
+    }
+    .col-xxl-12{
+        width: 99.96%;
+    } 
+    .d-toggle-none{
+        display: none;
+    }
+    .d-flex{
+        display: flex;
+    }    
+}
+@media  (max-width:1399px){
+    .container{
+        max-width: 1140px;
+    }
+    .third, .fourth, .fifth, .sixth, .seventh{
+        display: flex;
+    }
+    .banner .banner-content h1, .banner .banner-content span{
+        font-size: 68px;
+    }
+    .banner .banner-content p{
+        font-size: 16px;
+    }
+    .banner .banner-content a{
+        padding: 25px 50px;
+    }
+    .banner{
+        padding: 280px 0;
+    }
+    .history .history-content h2{
+        font-size: 42px;
+    }
+    .col-xl-1{
+        width: 8.33%;
+    }
+    .col-xl-2{
+        width: 16.66%;
+    }
+    .col-xl-3{
+        width: 24.99%;
+    }
+    .col-xl-4{
+        width: 33.32%;
+    }
+    .col-xl-5{
+        width: 41.65%;
+    }
+    .col-xl-6{
+        width: 49.98%;
+    }
+    .col-xl-7{
+        width: 58.31%;
+    }
+    .col-xl-8{
+        width: 66.64%;
+    }
+    .col-xl-9{
+        width: 74.97%;
+    }
+    .col-xl-10{
+        width: 83.3%;
+    }
+    .col-xl-11{
+        width: 91.63%;
+    }
+    .col-xl-12{
+        width: 99.96%;
+    } 
+    .d-toggle-none{
+        display: none;
+    }
+    .d-flex{
+        display: flex;
+    }
+
+}
+@media  (max-width:1199px){
+    .container{
+        max-width: 960px;
+    }
+    .third, .fourth, .fifth, .sixth, .seventh{
+        display: none;
+    }
+    .banner .banner-content h1, .banner .banner-content span{
+        font-size: 60px;
+    }
+    .banner{
+        padding: 100px 0;
+    }
+    .col-lg-1{
+        width: 8.33%;
+    }
+    .col-lg-2{
+        width: 16.66%;
+    }
+    .col-lg-3{
+        width: 24.99%;
+    }
+    .col-lg-4{
+        width: 33.32%;
+    }
+    .col-lg-5{
+        width: 41.65%;
+    }
+    .col-lg-6{
+        width: 49.98%;
+    }
+    .col-lg-7{
+        width: 58.31%;
+    }
+    .col-lg-8{
+        width: 66.64%;
+    }
+    .col-lg-9{
+        width: 74.97%;
+    }
+    .col-lg-10{
+        width: 83.3%;
+    }
+    .col-lg-11{
+        width: 91.63%;
+    }
+    .col-lg-12{
+        width: 99.96%;
+    }   
+}
+@media (max-width:991px){
+    .container{
+        max-width: 720px;
+    }
+    .d-md-none{
+        display: none;
+    }
+    .d-md-flex{
+        display: flex;
+    }
+    .third, .fourth, .fifth, .sixth, .seventh{
+        display: none;
+    }
+    .banner .banner-content h1, .banner .banner-content span{
+        font-size: 57px;
+    }
+    .banner .banner-content p{
+        font-size: 13.5px;
+    }
+    .banner .banner-content a{
+        font-size: 14px;
+        padding: 25px 42px;
+    }
+    .banner{
+        padding: 100px 0;
+    }
+    .col-md-1{
+        width: 8.33%;
+    }
+    .col-md-2{
+        width: 16.66%;
+    }
+    .col-md-3{
+        width: 24.99%;
+    }
+    .col-md-4{
+        width: 33.32%;
+    }
+    .col-md-5{
+        width: 41.65%;
+    }
+    .col-md-6{
+        width: 49.98%;
+    }
+    .col-md-7{
+        width: 58.31%;
+    }
+    .col-md-8{
+        width: 66.64%;
+    }
+    .col-md-9{
+        width: 74.97%;
+    }
+    .col-md-10{
+        width: 83.3%;
+    }
+    .col-md-11{
+        width: 91.63%;
+    }
+    .col-md-12{
+        width: 99.96%;
+    }   
+    .booktable::after{
+        display: flex;
+    }
+}
+@media (max-width:767px){
+    .container{
+        max-width: 540px;
+    }
+    .third, .fourth, .fifth, .sixth, .seventh{
+        display: none;
+    }
+    .banner .banner-content h1, .banner .banner-content span{
+        font-size: 34px;
+    }
+    .banner .banner-content p{
+        font-size: 13px;
+        line-height: 1.5;
+    }
+    .banner{
+        padding: 100px 0;
+    } 
+    .banner .banner-content a{
+        font-size: 12px;
+        padding: 16px 21px;
+    }   
+    .col-sm-1{
+        width: 8.33%;
+    }
+    .col-sm-2{
+        width: 16.66%;
+    }
+    .col-sm-3{
+        width: 24.99%;
+    }
+    .col-sm-4{
+        width: 33.32%;
+    }
+    .col-sm-5{
+        width: 41.65%;
+    }
+    .col-sm-6{
+        width: 49.98%;
+    }
+    .col-sm-7{
+        width: 58.31%;
+    }
+    .col-sm-8{
+        width: 66.64%;
+    }
+    .col-sm-9{
+        width: 74.97%;
+    }
+    .col-sm-10{
+        width: 83.3%;
+    }
+    .col-sm-11{
+        width: 91.63%;
+    }
+    .col-sm-12{
+        width: 99.96%;
+    } 
+    .d-none{
+        display: none;
+    }
+    .booktable::after{
+        display: none;
+    }
+}
+@media (max-width:575px){
+    .container{
+        max-width: 100%;
+    }
+    .third, .fourth, .fifth, .sixth, .seventh{
+        display: none;
+    }
+    .banner .banner-content h1, .banner .banner-content span{
+        font-size: 34px;
+    }
+    .banner .banner-content p{
+        font-size: 13px;
+        line-height: 1.5;
+    }
+    .banner{
+        padding: 100px 0;
+    }
+    .banner .banner-content a{
+        font-size: 12px;
+        padding: 16px 21px;
+    }  
+    .d-none{
+        display: none;
+    }
+    .video{
+        padding: 100px;
+    }
+    .booktable::after{
+        display: none;
+    }  
+}
+
+
+

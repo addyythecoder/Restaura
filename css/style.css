@@ -104,10 +104,8 @@ a{
 header{
     padding: 20px 0 0;
 }
-
 header .menu{
-    margin-left: 10px;
-    padding: 19px 0 0;   
+    margin-left: 10px;   
 }
 header .menu ul li a{
     color: var(--secondary-color);
@@ -150,9 +148,17 @@ header .menu ul li:nth-last-child(3) a:hover::after, .banner .banner-content a:h
 header .menu ul li:nth-last-child(3) a:hover{
     color: #282b2e;
 }
-
+.toggle{
+    justify-content: flex-end;
+}
 header .menu ul li a:hover{
     color: var(--danger-color);
+}
+.align-center{
+    align-items: center;
+}
+.space-between{
+    justify-content: space-between;
 }
 /* header end  */
 /* banner start  */
@@ -324,6 +330,10 @@ header .menu ul li a:hover{
 }
 /* service end */
 /* combo start */
+.px-0{
+    padding-left: 0;
+    padding-right: 0;
+}
 .combo{
     padding: 110px 0;
     background-image: url('../img/speacial-bg.jpg');
@@ -484,9 +494,6 @@ header .menu ul li a:hover{
 }
 .menu-main .row{
     margin-bottom: 10px;
-}
-.d-flex1{
-    display: flex;
 }
 /* menu end  */
 
@@ -873,7 +880,8 @@ footer .info ul li i{
 }
 footer .footer-bottom{
     border-top: 1px solid #444;
-    padding-top: 24px;
+    margin-top: 20px;
+    padding: 20px;
     justify-content: space-between;
 }
 .footer-bottom p{
